@@ -4,6 +4,4 @@
 
 🧠 My research is on understanding how neural networks learn and what new ways can they learn — with two recent papers accepted to SVRG and Beyond via Posterior Correction (ICML 2026, Oral) and nu-Bayes: Robust Belief Updating Under Subpopulation Shift (ICLR 2027). 
 
-👯 Open to collaborations
-
-📫 Reach me on LinkedIn · Twitter · or by email.
+👯 Open to collaborations. Reach me on LinkedIn · Twitter · or by email.
